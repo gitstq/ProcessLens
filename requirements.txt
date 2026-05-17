@@ -1,0 +1,9 @@
+# ProcessLens - Zero Dependencies!
+# This project is designed to work with Python standard library only
+# No external dependencies required
+
+# Optional development dependencies (uncomment if needed)
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0
+# mypy>=0.950
